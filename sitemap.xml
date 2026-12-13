@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.strates.energy/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.strates.energy/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.strates.energy/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.strates.energy/de/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.strates.energy/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.strates.energy/"/>
+    <loc>https://strates.energy/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/"/>
   </url>
   <url>
-    <loc>https://www.strates.energy/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.strates.energy/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.strates.energy/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.strates.energy/de/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.strates.energy/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.strates.energy/"/>
+    <loc>https://strates.energy/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/"/>
   </url>
   <url>
-    <loc>https://www.strates.energy/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.strates.energy/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.strates.energy/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.strates.energy/de/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.strates.energy/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.strates.energy/"/>
+    <loc>https://strates.energy/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/"/>
   </url>
   <url>
-    <loc>https://www.strates.energy/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.strates.energy/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.strates.energy/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.strates.energy/de/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.strates.energy/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.strates.energy/"/>
+    <loc>https://strates.energy/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/"/>
   </url>
-  <url><loc>https://www.strates.energy/legal.html</loc></url>
+  <url><loc>https://strates.energy/legal.html</loc></url>
 </urlset>

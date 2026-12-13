@@ -14,4 +14,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.strates.energy/sitemap.xml
+Sitemap: https://strates.energy/sitemap.xml
