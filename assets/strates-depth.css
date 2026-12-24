@@ -59,3 +59,8 @@
 .detail-graphic .detail-art{aspect-ratio:16/9;width:100%;object-fit:cover;object-position:center 50%;max-width:390px}
 @media(max-width:780px){.hero-art img{max-width:none;aspect-ratio:4/3}.hero-art{margin-bottom:12px}}
 @media(max-width:540px){.domain-row .domain-art{max-height:none;aspect-ratio:16/9}.hero-art img{max-width:none;aspect-ratio:4/3}}
+
+/* Search-focused, visible practical questions. */
+.qa-row{padding:20px 0;border-bottom:1px solid var(--rule)}.qa-row h3{font-size:1.19rem;line-height:1.28;margin-bottom:9px}.qa-row p{font-size:1rem;line-height:1.59}.qa-list{min-width:0}
+
+.insight-main{padding-block:clamp(43px,6vw,84px)}.insight-article{max-width:790px;margin-inline:auto}.insight-article h1{font-size:clamp(2.25rem,4.4vw,3.65rem);max-width:26ch}.insight-article .hero-lead{max-width:60ch}.insight-article section{margin-top:35px;border-top:1px solid var(--rule);padding-top:23px}.insight-article section h2{font-size:1.65rem;margin-bottom:13px;max-width:100%}.insight-article section p{font-size:1.06rem;line-height:1.65}.insight-action{margin-top:32px;padding-top:25px;border-top:1px solid var(--rule)}

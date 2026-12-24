@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://strates.energy/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <loc>https://strates.energy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
@@ -10,7 +11,8 @@
   </url>
   <url>
     <loc>https://strates.energy/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
@@ -18,7 +20,8 @@
   </url>
   <url>
     <loc>https://strates.energy/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
@@ -26,7 +29,8 @@
   </url>
   <url>
     <loc>https://strates.energy/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/"/>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/"/>
@@ -36,6 +40,7 @@
 
   <url>
     <loc>https://strates.energy/fr/observabilite-reseau/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
@@ -44,6 +49,7 @@
   </url>
   <url>
     <loc>https://strates.energy/fr/exploitation-raccordement/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
@@ -52,6 +58,7 @@
   </url>
   <url>
     <loc>https://strates.energy/fr/digitalisation-reseau/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
@@ -60,6 +67,7 @@
   </url>
   <url>
     <loc>https://strates.energy/fr/flexibilite-tarifs-dynamiques/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
@@ -68,6 +76,7 @@
   </url>
   <url>
     <loc>https://strates.energy/en/grid-observability/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
@@ -76,6 +85,7 @@
   </url>
   <url>
     <loc>https://strates.energy/en/grid-operation-connections/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
@@ -84,6 +94,7 @@
   </url>
   <url>
     <loc>https://strates.energy/en/grid-digitalisation/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
@@ -92,6 +103,7 @@
   </url>
   <url>
     <loc>https://strates.energy/en/flexibility-dynamic-tariffs/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
@@ -100,6 +112,7 @@
   </url>
   <url>
     <loc>https://strates.energy/de/netzbeobachtbarkeit/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
@@ -108,6 +121,7 @@
   </url>
   <url>
     <loc>https://strates.energy/de/netzbetrieb-anschluss/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
@@ -116,6 +130,7 @@
   </url>
   <url>
     <loc>https://strates.energy/de/netzdigitalisierung/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
@@ -124,6 +139,7 @@
   </url>
   <url>
     <loc>https://strates.energy/de/flexibilitaet-dynamische-netztarife/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
@@ -132,6 +148,7 @@
   </url>
   <url>
     <loc>https://strates.energy/pt/observabilidade-rede/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
@@ -140,6 +157,7 @@
   </url>
   <url>
     <loc>https://strates.energy/pt/operacao-ligacao-rede/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
@@ -148,6 +166,7 @@
   </url>
   <url>
     <loc>https://strates.energy/pt/digitalizacao-rede/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
@@ -156,6 +175,7 @@
   </url>
   <url>
     <loc>https://strates.energy/pt/flexibilidade-tarifas-dinamicas/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
@@ -164,30 +184,42 @@
   </url>
   <url>
     <loc>https://strates.energy/en/diagnostic/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/diagnostic/"/>
   </url>
   <url>
     <loc>https://strates.energy/fr/diagnostic/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/diagnostic/"/>
   </url>
   <url>
     <loc>https://strates.energy/de/diagnostic/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/diagnostic/"/>
   </url>
   <url>
     <loc>https://strates.energy/pt/diagnostic/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/diagnostic/"/>
   </url>
+  <url><loc>https://strates.energy/fr/analyses/tarifs-reseau-dynamiques/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/analyses/tarifs-reseau-dynamiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/><xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/analysen/dynamische-netztarife/"/><xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/analises/tarifas-dinamicas-de-rede/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/></url>
+  <url><loc>https://strates.energy/en/insights/dynamic-network-tariffs/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/analyses/tarifs-reseau-dynamiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/><xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/analysen/dynamische-netztarife/"/><xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/analises/tarifas-dinamicas-de-rede/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/></url>
+  <url><loc>https://strates.energy/de/analysen/dynamische-netztarife/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/analyses/tarifs-reseau-dynamiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/><xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/analysen/dynamische-netztarife/"/><xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/analises/tarifas-dinamicas-de-rede/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/></url>
+  <url><loc>https://strates.energy/pt/analises/tarifas-dinamicas-de-rede/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/analyses/tarifs-reseau-dynamiques/"/><xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/><xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/analysen/dynamische-netztarife/"/><xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/analises/tarifas-dinamicas-de-rede/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/insights/dynamic-network-tariffs/"/></url>
 </urlset>
