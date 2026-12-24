@@ -33,4 +33,161 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/"/>
   </url>
   <url><loc>https://strates.energy/legal.html</loc></url>
+
+  <url>
+    <loc>https://strates.energy/fr/observabilite-reseau/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/observabilidade-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-observability/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/fr/exploitation-raccordement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/operacao-ligacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-operation-connections/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/fr/digitalisation-reseau/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/digitalizacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-digitalisation/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/fr/flexibilite-tarifs-dynamiques/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/flexibilidade-tarifas-dinamicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/en/grid-observability/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/observabilidade-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-observability/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/en/grid-operation-connections/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/operacao-ligacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-operation-connections/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/en/grid-digitalisation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/digitalizacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-digitalisation/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/en/flexibility-dynamic-tariffs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/flexibilidade-tarifas-dinamicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/de/netzbeobachtbarkeit/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/observabilidade-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-observability/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/de/netzbetrieb-anschluss/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/operacao-ligacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-operation-connections/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/de/netzdigitalisierung/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/digitalizacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-digitalisation/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/de/flexibilitaet-dynamische-netztarife/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/flexibilidade-tarifas-dinamicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/pt/observabilidade-rede/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/observabilite-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-observability/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbeobachtbarkeit/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/observabilidade-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-observability/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/pt/operacao-ligacao-rede/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/exploitation-raccordement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-operation-connections/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzbetrieb-anschluss/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/operacao-ligacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-operation-connections/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/pt/digitalizacao-rede/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/digitalisation-reseau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/grid-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/netzdigitalisierung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/digitalizacao-rede/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/grid-digitalisation/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/pt/flexibilidade-tarifas-dinamicas/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/flexibilite-tarifs-dynamiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/flexibilitaet-dynamische-netztarife/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/flexibilidade-tarifas-dinamicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://strates.energy/en/flexibility-dynamic-tariffs/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/en/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/fr/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/de/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  </url>
+  <url>
+    <loc>https://strates.energy/pt/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://strates.energy/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://strates.energy/fr/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://strates.energy/de/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://strates.energy/pt/diagnostic/"/>
+  </url>
 </urlset>
