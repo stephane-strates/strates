@@ -1,0 +1,49 @@
+/* Welcome screen — editorial grid infrastructure, existing Strates palette. */
+.hero.hero-welcome{display:block;padding-block:clamp(20px,3vw,38px) 25px}
+.welcome-panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);isolation:isolate;overflow:hidden;border-radius:12px;background:var(--ink);color:#fff;box-shadow:0 14px 40px #112f321c}
+.welcome-copy{min-width:0;padding:clamp(30px,4.3vw,65px);align-self:center}
+.hero-welcome .eyebrow{color:#b5e4dc;font-size:.8rem;letter-spacing:.055em;line-height:1.4;margin-bottom:18px}
+.hero-welcome h1{font-size:clamp(2.25rem,4.4vw,3.75rem);line-height:1.055;font-weight:600;color:#fff;text-wrap:balance;max-width:19ch}
+.hero-welcome .lead{color:#d6e7e3;font-size:clamp(1rem,1.25vw,1.13rem);line-height:1.52;max-width:49ch;margin-top:20px}
+.hero-welcome .hero-actions{gap:9px;margin-top:26px;align-items:stretch}
+.hero-welcome .hero-actions .btn{background:white;border-color:white;color:var(--ink);padding:12px 16px;min-height:46px;font-size:.96rem;font-weight:650;border-radius:6px}
+.hero-welcome .hero-actions .btn:hover{background:#d3efe6;border-color:#d3efe6;color:var(--ink)}
+.hero-welcome .hero-actions .btn.secondary{background:transparent;color:white;border-color:#a1c6bf}
+.hero-welcome .hero-actions .btn.secondary:hover{background:#294b4a;border-color:white}
+.hero-welcome .hero-note{margin-top:12px;color:#c0d7d1;font-size:.83rem;line-height:1.3}
+.hero-welcome .hero-art{position:relative;overflow:hidden;height:100%;min-height:100%;margin:0;padding:0;background:#25413a}
+.hero-welcome .hero-art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;object-position:57% 50%;border-radius:0;border:0;box-shadow:none}
+.hero-welcome .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#112f3230,transparent 30%),linear-gradient(0deg,#112f328f,transparent 32%);pointer-events:none}
+.hero-welcome .photo-credit{position:absolute;z-index:1;bottom:12px;right:14px;max-width:90%;color:#fff;background:#112f32ca;border-radius:4px;padding:5px 8px;margin:0;font-size:.72rem;text-align:right}
+.hero-welcome .welcome-domains{display:grid;grid-template-columns:minmax(0,1fr);margin-top:22px;border:0;padding:0}
+.hero-welcome .welcome-domains .caption{margin:0 0 8px;font-size:.87rem}
+.hero-welcome .welcome-domains .strata-mini{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;margin:0;border-top:1px solid var(--rule)}
+.hero-welcome .welcome-domains .strata-mini li{min-height:54px;padding:12px 0;grid-template-columns:4px minmax(0,1fr);align-items:center}
+.hero-welcome .welcome-domains .strata-mini a{font-size:.92rem;line-height:1.3}
+.hero-welcome .welcome-domains .meta{margin-top:9px;text-align:right}
+.hero-welcome a:focus-visible{outline-color:#aad9cf}
+.hero-welcome .welcome-domains a:focus-visible{outline-color:var(--teal)}
+@media (min-width:781px) and (max-width:1050px){.welcome-copy{padding:32px}.hero-welcome .hero-actions .btn{flex:1 1 100%}}
+@media (max-width:780px){
+ .hero.hero-welcome{padding:13px clamp(14px,4.25vw,24px) 23px}
+ .welcome-panel{grid-template-columns:1fr;border-radius:12px}
+ .hero-welcome .hero-art{grid-row:1;min-height:0;height:clamp(170px,43vw,285px)}
+ .hero-welcome .hero-art img{object-position:60% 56%}
+ .hero-welcome .hero-art::after{background:linear-gradient(0deg,#112f32 0%,#112f3244 23%,transparent 54%);}
+ .hero-welcome .photo-credit{top:10px;bottom:auto;right:10px;font-size:.68rem;padding:4px 7px}
+ .welcome-copy{padding:5px clamp(19px,5vw,30px) 24px}
+ .hero-welcome .eyebrow{font-size:.75rem;letter-spacing:.035em;line-height:1.4;margin-bottom:10px;color:#b8e6df}
+ .hero-welcome h1{font-size:clamp(2.02rem,7vw,2.85rem);line-height:1.07;max-width:25ch;text-wrap:balance}
+ .hero-welcome .lead{font-size:1rem;line-height:1.46;margin-top:13px}
+ .hero-welcome .hero-actions{margin-top:18px;gap:8px}
+ .hero-welcome .hero-actions .btn{width:100%;padding:11px 12px;min-height:45px;font-size:.98rem}
+ .hero-welcome .hero-note{font-size:.79rem;margin-top:10px;text-align:center}
+ .hero-welcome .welcome-domains{margin-top:17px}
+ .hero-welcome .welcome-domains .strata-mini{grid-template-columns:1fr 1fr;gap:0 14px}
+ .hero-welcome .welcome-domains .strata-mini li{min-height:45px;padding:10px 0}
+ .hero-welcome .welcome-domains .strata-mini a{font-size:.86rem}
+ .hero-welcome .welcome-domains .meta{text-align:left;font-size:.8rem}
+ body:has(.hero-welcome) .nav-inner{min-height:63px}
+ body:has(.hero-welcome) .menu-toggle{min-height:44px;border-radius:6px;padding:8px 12px;font-size:.95rem}
+}
+@media (max-width:360px){.hero-welcome h1{font-size:1.9rem}.hero-welcome .lead{font-size:.96rem}.welcome-copy{padding-inline:16px}.hero-welcome .hero-art{height:151px}}
